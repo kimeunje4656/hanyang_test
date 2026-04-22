@@ -1,0 +1,248 @@
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.up img {
+    width: 200px;      
+    height: auto;      /* 비율 유지 */
+    display: block;    /* 가운데 정렬 필수 */
+    margin: 20px auto; /* 좌우 자동 = 가운데 */
+}
+
+nav {
+    background-color: black;
+    width: 100%;
+    padding: 15px 0;
+}
+
+.nav_menu {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav_menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* 마우스 올렸을 때 */
+.nav_menu a:hover {
+    color: yellow;
+    transform: scale(1.1);
+}
+
+/* 현재 페이지 (클릭된 상태 유지) */
+.nav_menu a.active {
+    color: yellow;
+    border-bottom: 2px solid yellow;
+    padding-bottom: 5px;
+}
+
+.main_p {
+    position: relative;
+    z-index: 2;  /*  이미지가 위 */
+}
+
+.main_p img {
+    width: 100%;      /* 가로 꽉 채움 */
+    height: auto;     /* 비율 유지 */
+    display: block;
+}
+
+.pink_box {
+    width: 80%;
+    margin: -100px auto 0; /*  위로 끌어올려서 겹치게 */
+    background-color: #362F4F; 
+    padding: 110px;
+    position: relative;
+   
+}
+
+.pink_box h1 {
+    color: #76D2DB;
+    text-align: left;   /* 왼쪽 정렬 */
+    margin-top: 40px;
+    margin-bottom: 40px;
+     font-size: 48px; 
+    
+}
+.pink_box p a {
+    font-size: 25px;   /* 살짝 크게 */
+    font-weight: bold; /* 굵게 */
+    color: white;
+
+}
+
+.pink_box p {
+    font-size: 23px;        /* 글씨 크기 키우기 */ 
+    text-align: center; 
+    padding: 0 5px;   /* 양옆 여백 */
+    font-weight: 300;  /* 얇은 글씨 */    
+    color: white;
+    text-align: justify;  
+}
+
+.bott_p {
+    display: flex;
+    justify-content: center; /* 가로 가운데 */
+
+}
+
+.fav {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    flex-wrap: wrap; 
+}
+
+.fav_text {
+    display: flex;
+    flex-direction: column;  
+     margin-top: 40px;
+}
+
+.fav img {
+    margin-top: 30px;
+   align-items: center;
+   width: 660px;
+    
+}
+
+
+.fav_text ul {
+    margin-left: 30px;
+}
+
+.fav_text p {
+     margin-left: 30px;
+    
+
+}
+.fav h1{
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.fav_text h2 {
+    margin-top: 50px;  
+    font-size: 48px;
+}
+
+.last {
+    display: block;
+    width: 100%;
+    clear: both; /* 혹시 float 영향 있을 때 대비 */
+}
+
+body {
+    display: block;
+}
+
+.last h2{
+    font-size: 48px;
+}
+
+.lt {
+    display: flex;
+    justify-content: center;
+    gap: 20px;   
+}
+
+.card {
+    width: 400px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 450px;        /* 높이 통일 */
+    object-fit: cover;    /* 비율 유지하면서 꽉 채움 */
+    display: block;
+    
+}
+
+.card h3 {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+}
+
+
+.blbox {
+    background-color: rgba(0, 0, 0, 0.5); /* 반투명 회색 */
+    width: 100%;         
+    padding: 20px 0;      /* 위아래 여백 */
+    text-align: center;
+    position: relative;
+}
+
+.blbox p {
+    color: white;
+    font-size: 16px;
+    margin: 0;
+}
+.blbox a {
+    color: white;
+    text-decoration: none; /* 밑줄 제거 */
+    display: block;
+}
+
+.blbox:hover {
+    background-color: rgba(0, 0, 0, 0.7);
+    cursor: pointer;
+    transition: 0.3s;
+}
+.blbox a:hover {
+    color: yellow;  /*  마우스 올리면 노란색 */
+}
+
+
+.card a img {
+    transition: 0.3s;
+}
+
+.card a img:hover {
+    filter: brightness(60%);} /* 어두워짐 */
+
+
+footer {
+    background-color: #0b1f3a;  /* 남색 */
+    width: 100%;
+    padding: 100px 20px;
+    margin-top: 50px;
+}
+
+
+footer p {
+    margin: 10px 0;
+    font-size: 14px;
+    font-weight: 300;
+    color: white;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+.goldman-bold {
+  font-family: "Goldman", sans-serif;
+  font-weight: 700;
+}
